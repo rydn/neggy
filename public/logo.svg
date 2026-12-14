@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#111111"/>
+  <!-- film frame, inside the central 80% -->
+  <rect x="86" y="116" width="340" height="280" rx="22" fill="#242427" stroke="#ececec" stroke-width="10"/>
+  <!-- sprocket holes -->
+  <g fill="#111111">
+    <rect x="108" y="140" width="22" height="16" rx="4"/><rect x="108" y="198" width="22" height="16" rx="4"/>
+    <rect x="108" y="256" width="22" height="16" rx="4"/><rect x="108" y="314" width="22" height="16" rx="4"/>
+    <rect x="108" y="360" width="22" height="16" rx="4"/>
+    <rect x="382" y="140" width="22" height="16" rx="4"/><rect x="382" y="198" width="22" height="16" rx="4"/>
+    <rect x="382" y="256" width="22" height="16" rx="4"/><rect x="382" y="314" width="22" height="16" rx="4"/>
+    <rect x="382" y="360" width="22" height="16" rx="4"/>
+  </g>
+  <!-- half-negative / half-positive circle -->
+  <defs><clipPath id="c"><circle cx="256" cy="256" r="86"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect x="170" y="170" width="86" height="172" fill="#ececec"/>
+    <rect x="256" y="170" width="86" height="172" fill="#ff5a36"/>
+  </g>
+  <circle cx="256" cy="256" r="86" fill="none" stroke="#ececec" stroke-width="6"/>
+</svg>

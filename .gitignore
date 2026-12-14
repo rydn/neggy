@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# Local tooling state (eminiar memories/swarm config, generated Claude agents)
+.eminiar/
+.claude/
